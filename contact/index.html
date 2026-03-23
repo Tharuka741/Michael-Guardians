@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Michael Guardians</title>
+    <link rel="icon" type="image/png" href="/Resources/favicons/favicon-96x96.png" sizes="96x96">
+    <link rel="icon" type="image/svg+xml" href="/Resources/favicons/favicon.svg">
+    <link rel="shortcut icon" href="/Resources/favicons/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="/Resources/favicons/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-title" content="Michael Guardians">
+    <link rel="manifest" href="/Resources/favicons/site.webmanifest">
+    <link rel="stylesheet" href="../global.css">
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&amp;display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="sg-header">
+        <div class="sg-container">
+
+            <!-- Logo -->
+            <a href="/index.html" class="sg-logo">
+                <img src="/Resources/logo/logo.png" alt="Michael Guardians Logo">
+                <span>Michael Guardians</span>
+            </a>
+
+            <!-- Navigation -->
+            <nav class="sg-nav">
+                <ul>
+                    <li><a href="/index.html">Home</a></li>
+                    <li><a href="/about/index.html">About Us</a></li>
+                    <li><a href="/services/index.html">Services</a></li>
+                    <li><a href="/contact/index.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Right section -->
+            <div class="sg-right">
+                <a href="tel:+94768979043" class="sg-phone">+94 76 897 9043</a>
+                <a href="/contact/index.html#contact-section" class="sg-btn">GET STARTED</a>
+                <button class="mobile-menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- Contact Hero -->
+    <section class="contact-hero">
+        <div class="contact-hero-content">
+            <div class="contact-hero-badge">
+                <i class="fas fa-headset"></i>
+                Get In Touch
+            </div>
+            <h1>Contact <span>Michael Guardians</span></h1>
+            <p>We're here to answer your questions and provide professional security solutions tailored to your needs.</p>
+        </div>
+    </section>
+
+    <!-- Contact Main Section -->
+    <section class="contact-main-section">
+        <div class="contact-main-container">
+
+            <!-- Contact Info Cards -->
+            <div class="contact-info-grid">
+                <div class="contact-info-card reveal-scale">
+                    <div class="contact-info-icon">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <h3>Call Us Anytime</h3>
+                    <p>Our team is available to assist you with your security needs.</p>
+                    <div class="contact-link-row">
+                        <a href="tel:+94768979043" class="contact-link contact-link-inline">+94 76 897 9043</a>
+                        <span class="contact-link-separator"> / </span>
+                        <a href="tel:+94337119490" class="contact-link contact-link-inline">+94 33 711 9490</a>
+                    </div>
+                    <a href="tel:+94768979021" class="contact-link">
+                        <i class="fas fa-clock"></i> 24/7 Hotline: +94 76 897 9021
+                    </a>
+                </div>
+
+                <div class="contact-info-card reveal-scale reveal-delay-1">
+                    <div class="contact-info-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Email Support</h3>
+                    <p>Send us an email and we'll get back to you within 24 hours.</p>
+                    <a href="mailto:info@michaelguardians.com" class="contact-link">info@michaelguardians.com</a>                </div>
+
+                <div class="contact-info-card reveal-scale reveal-delay-2">
+                    <div class="contact-info-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Visit Our Office</h3>
+                    <p>Come visit us at our headquarters for a personal consultation.</p>
+                    <p class="contact-address">No 255 Kotugoda Road,<br>Church Junction, Seeduwa</p>
+                </div>
+            </div>
+
+            <!-- Contact Form Section -->
+            <div class="contact-form-section" id="contact-section">
+                <div class="contact-form-wrapper">
+                    <div class="contact-form-header reveal-left">
+                        <span class="contact-form-tag">SEND US A MESSAGE</span>
+                        <h2>Request a <strong>Free Consultation</strong></h2>
+                        <p>Fill out the form below and our security experts will contact you shortly to discuss your requirements.</p>
+                    </div>
+
+                    <form class="contact-form reveal-right" action="https://formspree.io/f/mpqpoedv" method="POST" target="_blank">
+                        <div class="form-group-row">
+                            <div class="form-group">
+                                <label for="fullName">Full Name *</label>
+                                <input type="text" id="fullName" name="fullName" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group-row">
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+94 76 XXX XXXX">
+                            </div>
+                            <div class="form-group">
+                                <label for="service">Service Interested In *</label>
+                                <select id="service" name="service" required>
+                                    <option value="">Select a service</option>
+                                    <option value="personal">Personal Security</option>
+                                    <option value="corporate">Corporate Security</option>
+                                    <option value="residential">Residential Security</option>
+                                    <option value="event">Event Security</option>
+                                    <option value="consultation">General Consultation</option>
+                                    <option value="others">Others</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="How can we help you?">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Your Message *</label>
+                            <textarea id="message" name="message" rows="6" placeholder="Tell us more about your security requirements..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="contact-submit-btn">
+                            <span>Send Message</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="contact-map-section">
+        <div class="contact-map-header reveal">
+            <h2>Find Us Here</h2>
+            <p>Visit our headquarters for a face-to-face consultation</p>
+        </div>
+        <div class="contact-map-container reveal-scale">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3960.290086841663!2d79.88493!3d7.14273!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zN8KwMDgnMzMuOCJOIDc5wrA1MycwNS43IkU!5e0!3m2!1sen!2slk!4v1234567890"
+                width="100%" 
+                height="450" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </section>
+
+    <!-- Business Hours Section -->
+    <section class="business-hours-section">
+        <div class="business-hours-container">
+            <div class="business-hours-content reveal-left">
+                <span class="hours-tag">OPERATING HOURS</span>
+                <h2>We're Here <strong>When You Need Us</strong></h2>
+                <p>Our security monitoring and emergency response services operate 24/7, 365 days a year. Office hours for consultations are listed below.</p>
+            </div>
+            <div class="business-hours-grid reveal-right">
+                <div class="hours-item">
+                    <div class="hours-day">
+                        <i class="fas fa-calendar-day"></i>
+                        <span>Monday - Saturday</span>
+                    </div>
+                    <div class="hours-time">8:30 - 4:30 PM</div>
+                </div>
+                <div class="hours-item">
+                    <div class="hours-day">
+                        <i class="fas fa-calendar-alt"></i>
+                        <span>Sunday</span>
+                    </div>
+                    <div class="hours-time">Closed</div>
+                </div>
+                <div class="hours-item emergency">
+                    <div class="hours-day">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Emergency Response</span>
+                    </div>
+                    <div class="hours-time">24/7 Available</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="sg-footer">
+        <div class="footer-container">
+
+            <!-- Column: Logo + Description -->
+            <div class="footer-col footer-brand">
+                <div class="footer-logo">
+                    <img src="/Resources/logo/logo.png" alt="Michael Guardians Logo" class="logo-img" loading="lazy" decoding="async">
+                </div>
+
+                <p class="footer-desc">
+                    Michael Guardians (Pvt) Ltd is a trusted, fully licensed security company in Sri Lanka, registered with the Ministry of Defence <br>(Reg. No. MOD/CSD/PS/01/888).
+                </p>
+
+            </div>
+
+            <!-- Column: Quick Links -->
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="/index.html">Home</a></li>
+                    <li><a href="/about/index.html">About Us</a></li>
+                    <li><a href="/services/index.html">Services</a></li>
+                    <li><a href="/contact/index.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Column: Business Hours -->
+            <div class="footer-col">
+                <h4>Business Hours</h4>
+                <ul class="footer-contact-list footer-hours-list">
+                    <li><i class="fas fa-clock"></i> 24/7 Emergency Response</li>
+                    <li><i class="fas fa-briefcase"></i> Mon - Sat: 8:30 AM - 4:30 PM</li>
+                </ul>
+            </div>
+
+            <!-- Column: Contact -->
+            <div class="footer-col">
+                <h4>Get In Touch</h4>
+                <ul class="footer-contact-list">
+                    <li><i class="fas fa-phone"></i> +94 76 897 9043</li>
+                    <li><i class="fas fa-phone"></i> +94 33 711 9490</li>
+                    <li><i class="fas fa-phone-volume"></i> +94 76 897 9021</li>
+                    <li class="footer-contact-break"><i class="fas fa-envelope"></i> info@michaelguardians.com</li>
+                    <li class="footer-contact-break"><i class="fas fa-map-marker-alt"></i> No 255 Kotugoda Road, Church Junction, Seeduwa</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <!-- Bottom Bar -->
+        <div class="footer-bottom">
+            <p>&copy; 2026 Michael Guardians (Pvt) Ltd - All Rights Reserved | Designed and Developed by <a href="https://katalysag.com" target="_blank" rel="noopener noreferrer">KATALYS</a></p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/94768979043" 
+        class="whatsapp-float" 
+        target="_blank" 
+        aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="/global.js"></script>
+</body>
+</html>

@@ -1,0 +1,651 @@
+/* ----------------------------------------------------
+   SERVICES PAGE - Premium Dark Theme
+---------------------------------------------------- */
+
+/* Services Intro Section */
+.services-intro-section {
+    background: #0F0F0F;
+    padding: 120px 0;
+}
+
+.services-intro-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 40px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.services-intro-tag {
+    color: #C0C0C0;
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-weight: 500;
+}
+
+.services-intro-title {
+    margin-top: 15px;
+    font-size: 40px;
+    font-weight: 700;
+    color: #FFFFFF;
+    line-height: 1.3;
+    margin-bottom: 25px;
+}
+
+.services-intro-title strong {
+    color: #C0C0C0;
+}
+
+.services-intro-text {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #B5B5B5;
+    margin-bottom: 20px;
+}
+
+.services-intro-visual {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.services-intro-icon {
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    background: rgba(192,192,192,0.05);
+    border: 2px solid rgba(192,192,192,0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.services-intro-icon::before {
+    content: '';
+    position: absolute;
+    inset: -20px;
+    border-radius: 50%;
+    border: 1px solid rgba(192,192,192,0.08);
+}
+
+.services-intro-icon i {
+    font-size: 120px;
+    color: rgba(192,192,192,0.3);
+}
+
+/* Detailed Services Section */
+.detailed-services-section {
+    background: #0A0A0A;
+    padding: 120px 0;
+}
+
+.detailed-services-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 40px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+}
+
+.detailed-service-card {
+    background: #111;
+    border: 1px solid #1F1F1F;
+    border-radius: 20px;
+    padding: 45px;
+    transition: border-color 0.4s ease, box-shadow 0.4s ease, transform 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.detailed-service-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, #C0C0C0, transparent);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.detailed-service-card:hover::before {
+    opacity: 1;
+}
+
+.detailed-service-card:hover {
+    transform: translateY(-8px);
+    border-color: rgba(192,192,192,0.3);
+    box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+}
+
+.ds-icon-wrapper {
+    margin-bottom: 30px;
+}
+
+.ds-icon {
+    width: 80px;
+    height: 80px;
+    border-radius: 16px;
+    background: rgba(192,192,192,0.08);
+    border: 1px solid rgba(192,192,192,0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.4s ease, transform 0.4s ease;
+}
+
+.detailed-service-card:hover .ds-icon {
+    background: rgba(192,192,192,0.15);
+    transform: scale(1.1);
+}
+
+.ds-icon i {
+    font-size: 36px;
+    color: #C0C0C0;
+}
+
+.ds-title {
+    font-size: 26px;
+    font-weight: 700;
+    color: #FFFFFF;
+    margin-bottom: 15px;
+}
+
+.ds-description {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #B5B5B5;
+    margin-bottom: 25px;
+}
+
+.ds-features {
+    list-style: none;
+    padding: 0;
+}
+
+.ds-features li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 15px;
+    color: #A5A5A5;
+    margin-bottom: 12px;
+}
+
+.ds-features li i {
+    color: #C0C0C0;
+    font-size: 14px;
+}
+
+
+/* Process Section */
+.process-section {
+    background: #0A0A0A;
+    padding: 120px 0;
+}
+
+.process-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+.process-header {
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+.process-tag {
+    color: #C0C0C0;
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.process-title {
+    margin-top: 15px;
+    font-size: 44px;
+    font-weight: 700;
+    color: #FFFFFF;
+    margin-bottom: 15px;
+}
+
+.process-title strong {
+    color: #C0C0C0;
+}
+
+.process-subtitle {
+    font-size: 17px;
+    color: #B5B5B5;
+}
+
+.process-timeline {
+    position: relative;
+}
+
+.process-step {
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    gap: 40px;
+    margin-bottom: 60px;
+    align-items: start;
+}
+
+.process-step:last-child {
+    margin-bottom: 0;
+}
+
+.process-number {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: rgba(192,192,192,0.08);
+    border: 2px solid rgba(192,192,192,0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    font-weight: 700;
+    color: #C0C0C0;
+    transition: background-color 0.4s ease, border-color 0.4s ease, transform 0.4s ease;
+}
+
+.process-step:hover .process-number {
+    background: rgba(192,192,192,0.15);
+    border-color: rgba(192,192,192,0.4);
+    transform: scale(1.1);
+}
+
+.process-content {
+    background: #111;
+    border: 1px solid #1F1F1F;
+    border-radius: 16px;
+    padding: 35px;
+    transition: background-color 0.4s ease, border-color 0.4s ease;
+}
+
+.process-step:hover .process-content {
+    border-color: rgba(192,192,192,0.3);
+    background: #151515;
+}
+
+.process-content h3 {
+    font-size: 24px;
+    font-weight: 600;
+    color: #FFFFFF;
+    margin-bottom: 12px;
+}
+
+.process-content p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #B5B5B5;
+}
+
+/* CTA Section */
+.services-cta-section {
+    background: linear-gradient(135deg, #0F0F0F 0%, #1A1A1A 100%);
+    padding: 100px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.services-cta-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: 
+        radial-gradient(circle at 30% 50%, rgba(192,192,192,0.08) 0%, transparent 50%);
+    pointer-events: none;
+}
+
+.services-cta-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px;
+    position: relative;
+    z-index: 2;
+}
+
+.services-cta-content {
+    text-align: center;
+}
+
+.services-cta-title {
+    font-size: 48px;
+    font-weight: 700;
+    color: #FFFFFF;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.services-cta-title strong {
+    color: #C0C0C0;
+}
+
+.services-cta-text {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #B5B5B5;
+    max-width: 800px;
+    margin: 0 auto 40px;
+}
+
+.services-cta-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.services-cta-btn {
+    padding: 18px 40px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
+    display: inline-block;
+}
+
+.services-cta-btn.primary {
+    background: #C0C0C0;
+    color: #0A0A0A;
+    border: 2px solid #C0C0C0;
+}
+
+.services-cta-btn.primary:hover {
+    background: transparent;
+    color: #C0C0C0;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(192,192,192,0.2);
+}
+
+.services-cta-btn.secondary {
+    background: transparent;
+    color: #C0C0C0;
+    border: 2px solid #C0C0C0;
+}
+
+.services-cta-btn.secondary:hover {
+    background: #C0C0C0;
+    color: #0A0A0A;
+    transform: translateY(-3px);
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+    .detailed-services-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+}
+
+@media (max-width: 991px) {
+    .services-intro-section,
+    .detailed-services-section,
+    .process-section,
+    .services-cta-section {
+        padding: 80px 0;
+    }
+
+    .services-intro-container {
+        grid-template-columns: 1fr;
+        gap: 50px;
+        padding: 0 30px;
+    }
+
+    .services-intro-icon {
+        width: 200px;
+        height: 200px;
+    }
+
+    .services-intro-icon i {
+        font-size: 80px;
+    }
+
+    .detailed-services-container,
+    .process-container,
+    .services-cta-container {
+        padding: 0 30px;
+    }
+
+    .process-step {
+        grid-template-columns: 90px 1fr;
+        gap: 25px;
+    }
+
+    .process-number {
+        width: 80px;
+        height: 80px;
+        font-size: 26px;
+    }
+
+    .detailed-service-card {
+        padding: 35px;
+    }
+}
+
+@media (max-width: 768px) {
+    .services-intro-title {
+        font-size: 28px;
+    }
+
+    .services-intro-text {
+        font-size: 16px;
+    }
+
+    .services-intro-icon {
+        width: 160px;
+        height: 160px;
+    }
+
+    .services-intro-icon i {
+        font-size: 60px;
+    }
+
+    .services-intro-icon::before {
+        inset: -15px;
+    }
+
+    .process-title,
+    .services-cta-title {
+        font-size: 30px;
+    }
+
+    .detailed-service-card {
+        padding: 30px;
+    }
+
+    .ds-features li {
+        font-size: 14px;
+    }
+
+    .process-step {
+        grid-template-columns: 70px 1fr;
+        gap: 20px;
+    }
+
+    .process-number {
+        width: 65px;
+        height: 65px;
+        font-size: 22px;
+    }
+
+    .process-content {
+        padding: 28px;
+    }
+
+    .process-content h3 {
+        font-size: 20px;
+    }
+
+    .process-content p {
+        font-size: 15px;
+    }
+
+    .services-cta-buttons {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .services-cta-btn {
+        width: 100%;
+        max-width: 300px;
+        text-align: center;
+        padding: 16px 35px;
+    }
+}
+
+@media (max-width: 600px) {
+    .services-intro-section,
+    .detailed-services-section,
+    .process-section,
+    .services-cta-section {
+        padding: 50px 0;
+    }
+
+    .services-intro-container,
+    .detailed-services-container,
+    .process-container,
+    .services-cta-container {
+        padding: 0 20px;
+    }
+
+    .services-intro-tag,
+    .process-tag {
+        font-size: 11px;
+        letter-spacing: 1.5px;
+    }
+
+    .services-intro-title {
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+
+    .services-intro-text {
+        font-size: 15px;
+        margin-bottom: 15px;
+    }
+
+    .services-intro-icon {
+        width: 140px;
+        height: 140px;
+    }
+
+    .services-intro-icon i {
+        font-size: 50px;
+    }
+
+    .services-intro-icon::before {
+        inset: -10px;
+    }
+
+    .detailed-service-card {
+        padding: 25px;
+        border-radius: 16px;
+    }
+
+    .ds-icon {
+        width: 60px;
+        height: 60px;
+        border-radius: 12px;
+    }
+
+    .ds-icon i {
+        font-size: 28px;
+    }
+
+    .ds-title {
+        font-size: 20px;
+        margin-bottom: 12px;
+    }
+
+    .ds-description {
+        font-size: 15px;
+        margin-bottom: 20px;
+    }
+
+    .ds-features li {
+        font-size: 13px;
+        margin-bottom: 10px;
+    }
+
+    .process-title {
+        font-size: 26px;
+    }
+
+    .process-step {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        margin-bottom: 40px;
+    }
+
+    .process-number {
+        width: 60px;
+        height: 60px;
+        font-size: 20px;
+        margin: 0 auto;
+    }
+
+    .process-content {
+        padding: 25px;
+        border-radius: 14px;
+    }
+
+    .process-content h3 {
+        font-size: 18px;
+    }
+
+    .process-content p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .services-cta-title {
+        font-size: 24px;
+        line-height: 1.3;
+    }
+
+    .services-cta-text {
+        font-size: 15px;
+        margin-bottom: 30px;
+    }
+
+    .services-cta-btn {
+        padding: 15px 30px;
+        font-size: 15px;
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .services-intro-title,
+    .process-title,
+    .services-cta-title {
+        font-size: 22px;
+    }
+
+    .detailed-service-card,
+    .process-content {
+        padding: 20px;
+    }
+
+    .ds-title {
+        font-size: 18px;
+    }
+
+    .process-content h3 {
+        font-size: 16px;
+    }
+}
