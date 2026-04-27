@@ -303,9 +303,9 @@
 
 .team-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 50px;
-    max-width: 1000px;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1400px;
     margin: 0 auto;
 }
 
@@ -345,7 +345,6 @@
                 filter 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
 }
 
-
 .team-overlay {
     position: absolute;
     inset: 0;
@@ -382,6 +381,18 @@
     text-shadow: 0 2px 12px rgba(0,0,0,0.9), 
                  0 4px 20px rgba(0,0,0,0.8),
                  0 0 40px rgba(0,0,0,0.6);
+}
+
+.team-name-meta {
+    color: #FFFFFF;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.45;
+    letter-spacing: 0.3px;
+    margin-bottom: 10px;
+    text-shadow: 0 2px 12px rgba(0,0,0,0.95),
+                 0 4px 20px rgba(0,0,0,0.8),
+                 0 0 30px rgba(0,0,0,0.65);
 }
 
 .team-info span {
@@ -519,6 +530,16 @@
         line-height: 1.3;
     }
 
+    .team-info-mobile .team-name-meta {
+        color: #1A1A1A;
+        font-size: 12px;
+        font-weight: 600;
+        line-height: 1.5;
+        letter-spacing: 0.4px;
+        margin-bottom: 10px;
+        text-shadow: none;
+    }
+
     .team-info-mobile span {
         color: #666666;
         font-size: 13px;
@@ -583,6 +604,10 @@
         font-size: 17px;
     }
 
+    .team-info-mobile .team-name-meta {
+        font-size: 11px;
+    }
+
     .team-info-mobile span {
         font-size: 12px;
         margin-bottom: 12px;
@@ -618,6 +643,10 @@
 
     .team-info-mobile h3 {
         font-size: 16px;
+    }
+
+    .team-info-mobile .team-name-meta {
+        font-size: 11px;
     }
 
     .team-info-mobile span {
@@ -1027,5 +1056,142 @@
         max-width: 100%;
         padding: 14px;
         font-size: 15px;
+    }
+}
+
+/* ----------------------------------------------------
+   ABOUT RESPONSIVE TUNING
+---------------------------------------------------- */
+
+.vm-section,
+.team-section,
+.apart-section {
+    padding: clamp(64px, 10vw, 140px) 0;
+}
+
+.vm-container,
+.team-container,
+.apart-container {
+    padding: 0 clamp(16px, 4vw, 40px);
+}
+
+.vm-container {
+    gap: clamp(32px, 6vw, 80px);
+}
+
+.vm-content {
+    padding: clamp(32px, 5vw, 60px);
+}
+
+.vm-title {
+    font-size: clamp(1.75rem, 3.4vw, 2.125rem);
+}
+
+.vm-text {
+    font-size: clamp(1rem, 1.7vw, 1.0625rem);
+}
+
+.team-title,
+.apart-title,
+.cta-light-title {
+    font-size: clamp(1.75rem, 4.4vw, 2.75rem);
+}
+
+.apart-subtitle,
+.cta-light-text {
+    font-size: clamp(1rem, 1.8vw, 1.125rem);
+}
+
+.team-grid,
+.apart-grid {
+    gap: clamp(20px, 3vw, 35px);
+}
+
+.team-card,
+.apart-card {
+    min-height: 100%;
+}
+
+.cta-light-section {
+    padding: clamp(60px, 10vw, 140px) 20px;
+}
+
+@media (max-width: 900px) {
+    .team-grid {
+        grid-template-columns: 1fr;
+        max-width: 760px;
+    }
+
+    .team-card {
+        border-radius: 16px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .team-overlay {
+        display: none;
+    }
+
+    .team-image {
+        aspect-ratio: 3 / 2.9;
+    }
+
+    .team-info-mobile {
+        display: block;
+        padding: 26px;
+        background: #FFFFFF;
+        text-align: left;
+    }
+
+    .team-info-mobile h3 {
+        color: #1A1A1A;
+        font-size: 20px;
+        font-weight: 700;
+        margin-bottom: 8px;
+        line-height: 1.3;
+    }
+
+    .team-info-mobile .team-name-meta {
+        color: #1A1A1A;
+        font-size: 12px;
+        font-weight: 600;
+        line-height: 1.5;
+        letter-spacing: 0.4px;
+        margin-bottom: 10px;
+        text-shadow: none;
+    }
+
+    .team-info-mobile span {
+        color: #666666;
+        font-size: 13px;
+        letter-spacing: 1.2px;
+        text-transform: uppercase;
+        font-weight: 600;
+        display: block;
+        margin-bottom: 15px;
+    }
+
+    .team-info-mobile p {
+        color: #4A4A4A;
+        font-size: 14px;
+        line-height: 1.7;
+        padding-top: 15px;
+        border-top: 1px solid #E5E5E5;
+    }
+
+    .team-card:hover {
+        transform: none;
+        box-shadow: none;
+    }
+
+    .team-card:hover img {
+        transform: none;
+        filter: none;
+    }
+}
+
+@media (max-width: 700px) {
+    .apart-grid {
+        grid-template-columns: 1fr;
     }
 }

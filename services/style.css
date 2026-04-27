@@ -649,3 +649,98 @@
         font-size: 16px;
     }
 }
+
+/* ----------------------------------------------------
+   SERVICES RESPONSIVE TUNING
+---------------------------------------------------- */
+
+.services-intro-section,
+.detailed-services-section,
+.process-section,
+.services-cta-section {
+    padding: clamp(64px, 10vw, 120px) 0;
+}
+
+.services-intro-container,
+.detailed-services-container,
+.process-container,
+.services-cta-container {
+    padding: 0 clamp(16px, 4vw, 40px);
+}
+
+.services-intro-title {
+    font-size: clamp(2rem, 4vw, 2.5rem);
+}
+
+.services-intro-text,
+.ds-description,
+.process-content p,
+.services-cta-text {
+    font-size: clamp(1rem, 1.8vw, 1.125rem);
+}
+
+.detailed-services-container {
+    gap: clamp(24px, 3vw, 40px);
+}
+
+.detailed-service-card {
+    padding: clamp(28px, 4vw, 45px);
+}
+
+.process-step {
+    gap: clamp(20px, 3vw, 40px);
+}
+
+.process-title {
+    font-size: clamp(1.9rem, 4.2vw, 2.75rem);
+}
+
+.services-cta-title {
+    font-size: clamp(2rem, 4.6vw, 3rem);
+}
+
+@media (max-width: 1100px) {
+    .services-intro-container {
+        grid-template-columns: 1fr;
+        gap: 48px;
+    }
+
+    .services-intro-visual {
+        order: -1;
+    }
+
+    .services-intro-icon {
+        width: 220px;
+        height: 220px;
+    }
+
+    .services-intro-icon i {
+        font-size: 88px;
+    }
+
+    .process-step {
+        grid-template-columns: 90px 1fr;
+    }
+}
+
+@media (max-width: 820px) {
+    .process-step {
+        grid-template-columns: 1fr;
+    }
+
+    .process-number {
+        margin: 0 auto;
+    }
+
+    .process-content {
+        padding: 28px;
+    }
+}
+
+@media (max-width: 700px) {
+    .services-cta-btn {
+        width: 100%;
+        max-width: 320px;
+        text-align: center;
+    }
+}

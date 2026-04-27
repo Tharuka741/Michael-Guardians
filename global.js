@@ -37,6 +37,19 @@ function initMobileMenu() {
             setMenuState(false);
         }
     });
+
+    const desktopViewport = window.matchMedia('(min-width: 992px)');
+    const syncMenuToViewport = event => {
+        if (event.matches) {
+            setMenuState(false);
+        }
+    };
+
+    if (typeof desktopViewport.addEventListener === 'function') {
+        desktopViewport.addEventListener('change', syncMenuToViewport);
+    } else if (typeof desktopViewport.addListener === 'function') {
+        desktopViewport.addListener(syncMenuToViewport);
+    }
 }
 
 function initRevealAnimations() {
