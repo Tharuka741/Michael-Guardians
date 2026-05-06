@@ -473,6 +473,10 @@ body.nav-open {
     color: #222;
 }
 
+.about-container > * {
+    min-width: 0;
+}
+
 .about-tag {
     color: #666;
     letter-spacing: 2px;
@@ -613,6 +617,7 @@ FOOTER
     max-width: 360px;
     color: #AAAAAA;
     line-height: 1.6;
+    overflow-wrap: anywhere;
 }
 
 .footer-col h4 {
@@ -620,6 +625,10 @@ FOOTER
     font-size: 18px;
     margin-bottom: 20px;
     font-weight: 600;
+}
+
+.footer-col {
+    min-width: 0;
 }
 
 .footer-col ul {
@@ -634,6 +643,7 @@ FOOTER
     color: #AAAAAA;
     text-decoration: none;
     transition: 0.3s ease;
+    overflow-wrap: anywhere;
 }
 
 .footer-col ul li a:hover {
@@ -646,6 +656,7 @@ FOOTER
     display: flex;
     align-items: center;
     gap: 12px;
+    overflow-wrap: anywhere;
 }
 
 .footer-hours-list li {
@@ -671,6 +682,8 @@ FOOTER
 .footer-bottom p {
     color: #888;
     font-size: 14px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
 }
 
 .footer-bottom a {
@@ -1016,5 +1029,96 @@ html {
 
     .whatsapp-float {
         right: 16px;
+    }
+}
+
+/* -----------------------------------
+   FINAL RESPONSIVE POLISH
+----------------------------------- */
+@media (max-width: 991px) {
+    .hero {
+        align-items: flex-start;
+        min-height: min(92svh, 760px);
+        padding-top: clamp(120px, 18vw, 150px);
+        padding-bottom: clamp(48px, 8vw, 72px);
+    }
+
+    .hero-inner {
+        padding-top: 0;
+        padding-bottom: 0;
+    }
+
+    .hero-content {
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 860px) {
+    .sg-btn {
+        display: none;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-brand {
+        grid-column: auto;
+    }
+
+    .footer-desc {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    .hero {
+        min-height: auto;
+        padding-top: 112px;
+        padding-bottom: 48px;
+    }
+
+    .hero-buttons {
+        margin-top: 28px;
+    }
+}
+
+@media (max-width: 1100px) {
+    .footer-container {
+        grid-template-columns: 1fr;
+        max-width: 680px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .footer-brand {
+        grid-column: auto;
+    }
+
+    .footer-logo {
+        margin-top: 0;
+    }
+
+    .footer-contact-list li {
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 600px) {
+    .sg-footer {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .footer-container {
+        gap: 28px;
+    }
+
+    .footer-logo .logo-img {
+        height: 82px;
+    }
+
+    .footer-bottom {
+        margin-top: 32px;
     }
 }

@@ -698,3 +698,39 @@
         display: none;
     }
 }
+
+/* ================================================
+   CONTACT FINAL RESPONSIVE POLISH
+   ================================================ */
+.contact-link {
+    font-size: clamp(1rem, 1.9vw, 1.125rem);
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 960px) {
+    .contact-info-grid {
+        grid-template-columns: 1fr;
+        max-width: 760px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .contact-form-wrapper {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 720px) {
+    .contact-hero {
+        min-height: auto;
+    }
+
+    .contact-submit-btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .hours-item {
+        align-items: flex-start;
+    }
+}
