@@ -561,6 +561,9 @@ body.nav-open {
     display: flex;
     align-items: center;
     justify-content: center;
+    text-decoration: none;
+    line-height: 1;
+    -webkit-tap-highlight-color: transparent;
     box-shadow: 0 0 12px rgba(0,0,0,0.4);
     z-index: 9999;
     transition: 0.3s ease;
@@ -573,6 +576,7 @@ body.nav-open {
 
 .whatsapp-float i {
     margin-left: 1px;
+    line-height: 1;
 }
 
 
