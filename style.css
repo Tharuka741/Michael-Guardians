@@ -248,6 +248,11 @@
     color: #000;
 }
 
+.client-logo {
+    display: flex;
+    align-items: center;
+}
+
 .client-logo1 img {
     height: 50px;
     width: auto;
@@ -797,25 +802,78 @@
 }
 
 @media (max-width: 600px) {
+    .client-slider-section {
+        padding: 0 0 12px;
+    }
+
+    .client-slider-container {
+        background: #F3F3F3;
+    }
+
     .client-left-panel {
-        padding: 36px 20px;
+        padding: 28px 20px;
+        justify-content: flex-start;
+        gap: 14px;
+        background: #F6F6F6;
+    }
+
+    .client-tag {
+        font-size: 11px;
+        letter-spacing: 1.8px;
+    }
+
+    .client-title {
+        margin-top: 0;
+        font-size: 2rem;
+        line-height: 1.18;
+        min-height: calc(1.18em * 2);
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 2;
+        overflow: hidden;
+    }
+
+    .client-logo {
+        min-height: 56px;
+        margin-top: 2px;
     }
 
     .client-logo1 img,
     .client-logo2 img {
-        max-width: 180px;
+        width: auto;
+        max-width: 160px;
+        max-height: 44px;
         height: auto;
+        filter: none;
+        opacity: 1;
+        transform: none;
+        margin: 0;
+    }
+
+    .client-logo2 img {
+        max-width: 250px;
+        max-height: 56px;
     }
 
     .client-slider-nav {
-        padding: 16px 0 20px;
+        padding: 14px 0 18px;
     }
 
     .client-quote {
+        font-size: 15px;
         line-height: 1.65;
+        min-height: calc(1.65em * 5);
+        max-width: none;
+        margin-bottom: 0;
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 5;
+        overflow: hidden;
     }
 
     .client-author {
         line-height: 1.55;
+        min-height: calc(1.55em * 2);
+        margin-top: auto;
     }
 }
