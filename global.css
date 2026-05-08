@@ -20,6 +20,17 @@ body.nav-open {
     overflow: hidden;
 }
 
+@keyframes navItemIn {
+    from {
+        opacity: 0;
+        transform: translateX(18px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
 /* -----------------------------------
    HEADER
 ----------------------------------- */
@@ -153,6 +164,7 @@ body.nav-open {
     transition: 0.3s ease;
 }
 
+
 .mobile-menu-toggle.active span:nth-child(1) {
     transform: rotate(45deg) translate(8px, 8px);
 }
@@ -190,13 +202,20 @@ body.nav-open {
         position: fixed;
         top: 0;
         right: -100%;
-        width: 280px;
+        width: 100vw;
         height: 100vh;
-        background: rgba(10, 10, 10, 0.98);
-        padding: 80px 30px 30px;
-        transition: right 0.4s ease;
-        backdrop-filter: blur(10px);
-        border-left: 1px solid #1F1F1F;
+        background: #0A0A0A;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 80px 40px 60px;
+        transition: right 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+        z-index: 999;
+        overflow-y: auto;
+    }
+
+    .sg-nav::before {
+        display: none;
     }
 
     .sg-nav.active {
@@ -205,17 +224,30 @@ body.nav-open {
 
     .sg-nav ul {
         flex-direction: column;
-        gap: 0;
+        gap: 6px;
     }
 
     .sg-nav li {
-        border-bottom: 1px solid #1F1F1F;
+        border-bottom: none;
     }
+
+    .sg-nav.active li {
+        animation: navItemIn 0.32s ease both;
+    }
+
+    .sg-nav.active li:nth-child(1) { animation-delay: 0.06s; }
+    .sg-nav.active li:nth-child(2) { animation-delay: 0.12s; }
+    .sg-nav.active li:nth-child(3) { animation-delay: 0.18s; }
+    .sg-nav.active li:nth-child(4) { animation-delay: 0.24s; }
 
     .sg-nav a {
         display: block;
-        padding: 18px 0;
-        font-size: 18px;
+        padding: 16px 20px;
+        font-size: 22px;
+        font-weight: 500;
+        border-radius: 10px;
+        text-align: center;
+        transition: background 0.2s ease, color 0.2s ease;
     }
 
     .sg-nav a::after {
@@ -223,11 +255,14 @@ body.nav-open {
     }
 
     .sg-nav a:hover {
-        color: #C0C0C0;
+        background: rgba(255, 255, 255, 0.06);
+        color: #FFFFFF;
     }
 
     .sg-nav a.active {
+        background: rgba(192, 192, 192, 0.12);
         color: #FFFFFF;
+        font-weight: 600;
     }
 
     .sg-right {
@@ -1021,10 +1056,9 @@ html {
 
 @media (max-width: 991px) {
     .sg-nav {
-        width: min(320px, 100vw);
-        height: 100svh;
-        padding: 96px 24px 24px;
-        overflow-y: auto;
+        width: 100vw;
+        height: 100vh;
+        padding: 88px 40px 60px;
     }
 
     .hero {
