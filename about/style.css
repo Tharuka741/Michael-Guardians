@@ -1190,7 +1190,7 @@
     }
 }
 
-@media (max-width: 700px) {
+@media (max-width: 640px) {
     .apart-grid {
         grid-template-columns: 1fr;
     }
@@ -1274,11 +1274,6 @@
 }
 
 @media (max-width: 860px) {
-    .apart-grid {
-        grid-template-columns: 1fr;
-        max-width: 720px;
-    }
-
     .apart-header {
         max-width: 100%;
     }

@@ -506,22 +506,26 @@
         padding: 60px 40px;
     }
 
-    .form-group-row {
-        grid-template-columns: 1fr;
-    }
-
     .contact-map-section,
     .business-hours-section {
         padding: 80px 30px;
     }
+}
 
+@media (max-width: 768px) {
     .business-hours-container {
         grid-template-columns: 1fr;
-        gap: 50px;
+        gap: 40px;
     }
 
     .business-hours-content {
         padding-right: 0;
+    }
+}
+
+@media (max-width: 640px) {
+    .form-group-row {
+        grid-template-columns: 1fr;
     }
 }
 

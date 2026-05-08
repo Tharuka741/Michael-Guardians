@@ -1079,6 +1079,10 @@ html {
     .hero-content {
         margin: 0 auto;
     }
+
+    .hero-buttons {
+        justify-content: center;
+    }
 }
 
 @media (max-width: 860px) {
@@ -1147,7 +1151,7 @@ html {
     }
 
     .footer-col:last-child .footer-contact-list {
-        padding-right: 84px;
+        padding-right: 72px;
     }
 
     .footer-contact-text-address {
@@ -1156,5 +1160,25 @@ html {
 
     .footer-bottom {
         margin-top: 32px;
+    }
+
+    .footer-desc br {
+        display: none;
+    }
+}
+
+@media (max-width: 400px) {
+    .footer-col:last-child .footer-contact-list {
+        padding-right: 0;
+    }
+}
+
+@media (max-width: 380px) {
+    .hero-title {
+        font-size: 1.8rem;
+    }
+
+    .hero-subtitle {
+        font-size: 0.9rem;
     }
 }

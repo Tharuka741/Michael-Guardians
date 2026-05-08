@@ -385,7 +385,7 @@
 /* Responsive Design */
 @media (max-width: 1200px) {
     .detailed-services-container {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(2, 1fr);
         gap: 30px;
     }
 }
@@ -742,6 +742,10 @@
         width: 100%;
         max-width: 320px;
         text-align: center;
+    }
+
+    .detailed-services-container {
+        grid-template-columns: 1fr;
     }
 }
 
