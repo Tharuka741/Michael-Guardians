@@ -70,14 +70,36 @@ body.nav-open {
     text-decoration: none;
     font-size: 18px;
     font-weight: 400;
-    transition: 0.3s ease;
+    transition: color 0.25s ease;
+    position: relative;
+    padding-bottom: 6px;
 }
 
-.sg-nav a:hover,
+.sg-nav a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: #C0C0C0;
+    border-radius: 2px;
+    transform: scaleX(0);
+    transform-origin: left center;
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.sg-nav a:hover {
+    color: #FFFFFF;
+}
+
 .sg-nav a.active {
     color: #C0C0C0;
-    border-bottom: 2px solid #C0C0C0;
-    padding-bottom: 4px;
+}
+
+.sg-nav a:hover::after,
+.sg-nav a.active::after {
+    transform: scaleX(1);
 }
 
 
@@ -194,6 +216,18 @@ body.nav-open {
         display: block;
         padding: 18px 0;
         font-size: 18px;
+    }
+
+    .sg-nav a::after {
+        display: none;
+    }
+
+    .sg-nav a:hover {
+        color: #C0C0C0;
+    }
+
+    .sg-nav a.active {
+        color: #FFFFFF;
     }
 
     .sg-right {
