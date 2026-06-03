@@ -769,6 +769,39 @@ FOOTER
     max-width: 28ch;
 }
 
+.footer-address-item {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-address-entry {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.footer-address-entry i {
+    color: #C0C0C0;
+    flex: 0 0 20px;
+    margin-top: 0.18em;
+}
+
+.footer-address-text {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+}
+
+.footer-address-label {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #aaa;
+}
+
 .footer-bottom {
     margin-top: 60px;
     text-align: center;

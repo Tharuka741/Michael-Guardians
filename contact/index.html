@@ -15,6 +15,7 @@
     <link rel="stylesheet" href="style.css?v=20260508b">
 
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.min.css"/>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -104,7 +105,16 @@
                     </div>
                     <h3>Visit Our Office</h3>
                     <p>Come visit us at our headquarters for a personal consultation.</p>
-                    <p class="contact-address">No 255 Kotugoda Road,<br>Church Junction, Seeduwa</p>
+                    <div class="contact-address-group">
+                        <div class="contact-address-entry">
+                            <span class="contact-address-label">Head Office</span>
+                            <a href="https://maps.google.com/?q=No+49/G/3,+Thudella+East,+Ja+Ela" class="contact-address-link" target="_blank" rel="noopener noreferrer">No. 49/G/3, Thudella East, Ja Ela</a>
+                        </div>
+                        <div class="contact-address-entry">
+                            <span class="contact-address-label">Seeduwa Branch</span>
+                            <a href="https://maps.google.com/?q=No+255+Kotugoda+Road,+Church+Junction,+Seeduwa" class="contact-address-link" target="_blank" rel="noopener noreferrer">No. 255 Kotugoda Road, Church Junction, Seeduwa</a>
+                        </div>
+                    </div>
                 </div>
             </div>
 
@@ -173,19 +183,66 @@
     <section class="contact-map-section">
         <div class="contact-map-header reveal">
             <h2>Find Us Here</h2>
-            <p>Visit our headquarters for a face-to-face consultation</p>
+            <p>Two convenient locations across the Western Province</p>
         </div>
-        <div class="contact-map-container reveal-scale">
-            <iframe 
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3960.290086841663!2d79.88493!3d7.14273!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zN8KwMDgnMzMuOCJOIDc5wrA1MycwNS43IkU!5e0!3m2!1sen!2slk!4v1234567890"
-                width="100%" 
-                height="450" 
-                allowfullscreen="" 
-                loading="lazy" 
-                referrerpolicy="no-referrer-when-downgrade">
-            </iframe>
+        <div class="contact-map-container">
+            <div id="mg-map"></div>
         </div>
     </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            var headOffice    = [7.0732, 79.8916];
+            var seeduwaBranch = [7.1427, 79.8849];
+
+            var map = L.map('mg-map', {
+                center: [7.108, 79.888],
+                zoom: 12,
+                scrollWheelZoom: false,
+                attributionControl: false
+            });
+
+            L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+                maxZoom: 19
+            }).addTo(map);
+
+            var pinIcon = L.divIcon({
+                className: '',
+                html: '<div class="mg-map-pin"><i class="fas fa-map-marker-alt"></i></div>',
+                iconSize: [36, 36],
+                iconAnchor: [18, 36],
+                popupAnchor: [0, -38]
+            });
+
+            L.marker(headOffice, { icon: pinIcon })
+                .addTo(map)
+                .bindPopup(
+                    '<div class="mg-map-popup">' +
+                        '<span class="mg-map-popup-label">Head Office</span>' +
+                        '<strong>No. 49/G/3, Thudella East</strong>' +
+                        '<span>Ja Ela, Sri Lanka</span>' +
+                        '<a href="https://maps.google.com/?q=No+49/G/3,+Thudella+East,+Ja+Ela" target="_blank" rel="noopener noreferrer">Open in Google Maps &rarr;</a>' +
+                    '</div>',
+                    { maxWidth: 220 }
+                )
+                .openPopup();
+
+            L.marker(seeduwaBranch, { icon: pinIcon })
+                .addTo(map)
+                .bindPopup(
+                    '<div class="mg-map-popup">' +
+                        '<span class="mg-map-popup-label">Seeduwa Branch</span>' +
+                        '<strong>No. 255 Kotugoda Road</strong>' +
+                        '<span>Church Junction, Seeduwa</span>' +
+                        '<a href="https://maps.google.com/?q=No+255+Kotugoda+Road,+Church+Junction,+Seeduwa" target="_blank" rel="noopener noreferrer">Open in Google Maps &rarr;</a>' +
+                    '</div>',
+                    { maxWidth: 220 }
+                );
+
+            setTimeout(function () { map.invalidateSize(); }, 300);
+        });
+    </script>
 
     <!-- Business Hours Section -->
     <section class="business-hours-section">
@@ -265,7 +322,22 @@
                     <li><i class="fas fa-phone"></i><a href="tel:+94337119490" class="footer-contact-text">+94 33 711 9490</a></li>
                     <li><i class="fas fa-phone-volume"></i><a href="tel:+94768979021" class="footer-contact-text">+94 76 897 9021</a></li>
                     <li class="footer-contact-break"><i class="fas fa-envelope"></i><a href="mailto:info@michaelguardians.com" class="footer-contact-text footer-contact-text-email">info@michaelguardians.com</a></li>
-                    <li class="footer-contact-break"><i class="fas fa-map-marker-alt"></i><a href="https://maps.google.com/?q=No+255+Kotugoda+Road,+Church+Junction,+Seeduwa" class="footer-contact-text footer-contact-text-address" target="_blank" rel="noopener noreferrer">No 255 Kotugoda Road, Church Junction, Seeduwa</a></li>
+                    <li class="footer-contact-break footer-address-item">
+                        <div class="footer-address-entry">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div class="footer-address-text">
+                                <span class="footer-address-label">Head Office</span>
+                                <a href="https://maps.google.com/?q=No+49/G/3,+Thudella+East,+Ja+Ela" class="footer-contact-text" target="_blank" rel="noopener noreferrer">No. 49/G/3, Thudella East, Ja Ela</a>
+                            </div>
+                        </div>
+                        <div class="footer-address-entry">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div class="footer-address-text">
+                                <span class="footer-address-label">Seeduwa Branch</span>
+                                <a href="https://maps.google.com/?q=No+255+Kotugoda+Road,+Church+Junction,+Seeduwa" class="footer-contact-text" target="_blank" rel="noopener noreferrer">No. 255 Kotugoda Road, Church Junction, Seeduwa</a>
+                            </div>
+                        </div>
+                    </li>
                 </ul>
             </div>
 

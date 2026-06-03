@@ -156,6 +156,40 @@
     font-weight: 500;
 }
 
+.contact-address-group {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 4px;
+}
+
+.contact-address-entry {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.contact-address-label {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #888;
+}
+
+.contact-address-link {
+    color: #C0C0C0;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.5;
+    transition: color 0.3s ease;
+}
+
+.contact-address-link:hover {
+    color: #ffffff;
+}
+
 .contact-link {
     display: block;
     color: #C0C0C0;
@@ -365,10 +399,66 @@
     box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
 }
 
-.contact-map-container iframe {
-    border: 0;
+#mg-map {
+    width: 100%;
+    height: 480px;
     display: block;
-    filter: grayscale(0.3) invert(0.9) brightness(0.9);
+}
+
+/* Custom pin */
+.mg-map-pin {
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    color: #111111;
+    filter: drop-shadow(0 2px 6px rgba(0,0,0,0.6));
+}
+
+/* Custom popup */
+.mg-map-popup {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    font-family: 'Outfit', sans-serif;
+    padding: 4px 2px;
+}
+
+.mg-map-popup-label {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #888;
+    margin-bottom: 2px;
+}
+
+.mg-map-popup strong {
+    font-size: 14px;
+    font-weight: 600;
+    color: #111;
+    line-height: 1.3;
+}
+
+.mg-map-popup span {
+    font-size: 13px;
+    color: #555;
+}
+
+.mg-map-popup a {
+    margin-top: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #333;
+    text-decoration: none;
+    border-top: 1px solid #eee;
+    padding-top: 6px;
+}
+
+.mg-map-popup a:hover {
+    color: #000;
 }
 
 /* Business Hours Section */
