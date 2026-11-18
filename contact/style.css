@@ -5,27 +5,40 @@
 /* Contact Hero Section */
 .contact-hero {
     min-height: 60vh;
-    background: 
-        linear-gradient(rgba(10, 10, 10, 0.85), rgba(10, 10, 10, 0.85)),
-        url('/Resources/images/1.webp') center/cover no-repeat;
+    background: #08090B;
     display: flex;
     align-items: center;
     justify-content: center;
     text-align: center;
     padding: 180px 40px 30px;
     position: relative;
+    isolation: isolate;
+    overflow: hidden;
 }
 
+/* Background: static glow + dot grid; shares .hero-bg / .hero-noise from global.css */
+.contact-hero-bg {
+    background: radial-gradient(ellipse 60% 70% at 50% 58%, #1C2027 0%, #101317 45%, #08090B 100%);
+}
+
+.contact-hero-bg > .contact-hero-dots {
+    background-image: radial-gradient(circle at 2px 2px, rgba(255, 255, 255, 0.09) 1.2px, transparent 1.7px);
+    background-size: 28px 28px;
+    -webkit-mask-image: radial-gradient(ellipse 70% 80% at 50% 55%, #000 30%, transparent 85%);
+    mask-image: radial-gradient(ellipse 70% 80% at 50% 55%, #000 30%, transparent 85%);
+}
+
+/* Fade into the section below */
 .contact-hero::before {
     content: "";
     position: absolute;
-    inset: 0;
-    background: linear-gradient(
-        to bottom,
-        rgba(0, 0, 0, 0.3),
-        rgba(10, 10, 10, 0.9)
-    );
-    z-index: 1;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 180px;
+    background: linear-gradient(180deg, rgba(11, 11, 11, 0), #0B0B0B);
+    pointer-events: none;
+    z-index: 0;
 }
 
 .contact-hero-content {

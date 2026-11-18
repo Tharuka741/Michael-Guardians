@@ -11,14 +11,14 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/Resources/favicons/apple-touch-icon.png">
     <meta name="apple-mobile-web-app-title" content="Michael Guardians">
     <link rel="manifest" href="/Resources/favicons/site.webmanifest">
-    <link rel="stylesheet" href="../global.css?v=20260508e">
+    <link rel="stylesheet" href="../global.css?v=20261118c">
     <link rel="stylesheet" href="style.css?v=20260508b">
 
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
 </head>
 <body>
 
@@ -57,23 +57,112 @@
     </header>
 
     <!-- ================= HERO ================= -->
-    <section class="hero">
+    <section class="hero hero--services">
+        <div class="hero-bg" aria-hidden="true">
+            <svg class="hero-bg-art" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+                <defs>
+                    <pattern id="hero-dots" width="28" height="28" patternUnits="userSpaceOnUse">
+                        <circle cx="2" cy="2" r="1.2" fill="#FFFFFF" fill-opacity="0.09"/>
+                    </pattern>
+                </defs>
+                <rect width="1440" height="900" fill="url(#hero-dots)"/>
+                <path d="M1390.0 470.0L2610.0 470.0M1377.1 568.4L2555.5 884.1M1339.1 660.0L2395.6 1270.0M1278.7 738.7L2141.4 1601.4M1200.0 799.1L1810.0 1855.6M1108.4 837.1L1424.1 2015.5M1010.0 850.0L1010.0 2070.0M911.6 837.1L595.9 2015.5M820.0 799.1L210.0 1855.6M741.3 738.7L-121.4 1601.4M680.9 660.0L-375.6 1270.0M642.9 568.4L-535.5 884.1M630.0 470.0L-590.0 470.0M642.9 371.6L-535.5 55.9M680.9 280.0L-375.6 -330.0M741.3 201.3L-121.4 -661.4M820.0 140.9L210.0 -915.6M911.6 102.9L595.9 -1075.5M1010.0 90.0L1010.0 -1130.0M1108.4 102.9L1424.1 -1075.5M1200.0 140.9L1810.0 -915.6M1278.7 201.3L2141.4 -661.4M1339.1 280.0L2395.6 -330.0M1377.1 371.6L2555.5 55.9" stroke="#FFFFFF" stroke-opacity="0.04"/>
+                <g fill="none" stroke="#FFFFFF" stroke-opacity="0.045" stroke-dasharray="2 8">
+                    <circle cx="1010" cy="470" r="480"/>
+                    <circle cx="1010" cy="470" r="620"/>
+                    <circle cx="1010" cy="470" r="780"/>
+                    <circle cx="1010" cy="470" r="960"/>
+                </g>
+            </svg>
+            <div class="hero-dots"></div>
+            <div class="hero-scanline"></div>
+            <div class="hero-noise"></div>
+        </div>
+
         <div class="hero-inner">
 
-            <div class="hero-content reveal">
-                <div class="hero-badge">
+            <div class="hero-content">
+                <div class="hero-badge hero-rise">
                     <i class="fas fa-shield-alt"></i>
                     Our Services
                 </div>
 
-                <h1 class="hero-title">
-                    Elite Security Services<br>
-                    <strong>Tailored to Your Needs</strong>
+                <h1 class="hero-title hero-rise">
+                    Elite security services, <span>tailored to your needs.</span>
                 </h1>
 
-                <p class="hero-subtitle">
-                    At Michael Guardians we offer personal protection to corporate security solutions, delivering excellence in every assignment.
-                </p>
+                <div class="hero-service-list hero-rise" aria-label="Highlight a service on the radar">
+                    <button type="button" class="hero-service is-active" aria-pressed="true">
+                        <span class="hero-service-num">01</span>
+                        <span class="hero-service-name">Housing Protection</span>
+                    </button>
+                    <button type="button" class="hero-service" aria-pressed="false">
+                        <span class="hero-service-num">02</span>
+                        <span class="hero-service-name">Event Security</span>
+                    </button>
+                    <button type="button" class="hero-service" aria-pressed="false">
+                        <span class="hero-service-num">03</span>
+                        <span class="hero-service-name">Bodyguard Services</span>
+                    </button>
+                    <button type="button" class="hero-service" aria-pressed="false">
+                        <span class="hero-service-num">04</span>
+                        <span class="hero-service-name">Business Security</span>
+                    </button>
+                    <button type="button" class="hero-service" aria-pressed="false">
+                        <span class="hero-service-num">05</span>
+                        <span class="hero-service-name">Valuables Protection</span>
+                    </button>
+                    <button type="button" class="hero-service" aria-pressed="false">
+                        <span class="hero-service-num">06</span>
+                        <span class="hero-service-name">Travel Security</span>
+                    </button>
+                </div>
+
+                <div class="hero-buttons hero-rise">
+                    <a href="/contact/index.html#contact-section" class="btn btn-primary">Get Free Quote</a>
+                </div>
+            </div>
+
+            <div class="hero-radar" data-service-radar>
+                <svg viewBox="-80 -40 800 720" role="img" aria-label="Radar of the six Michael Guardians services; the highlighted sector shows the selected service">
+                    <defs>
+                        <radialGradient id="hero-radar-glow" cx="50%" cy="50%" r="50%">
+                            <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.07"/>
+                            <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+                        </radialGradient>
+                        <radialGradient id="hero-radar-wedge" cx="320" cy="320" r="300" gradientUnits="userSpaceOnUse">
+                            <stop offset="0" stop-color="#D4D8DE" stop-opacity="0.05"/>
+                            <stop offset="1" stop-color="#D4D8DE" stop-opacity="0.32"/>
+                        </radialGradient>
+                    </defs>
+                    <circle cx="320" cy="320" r="300" fill="url(#hero-radar-glow)"/>
+                    <g class="radar-wedge">
+                        <path d="M320 320L170.0 60.2A300 300 0 0 1 470.0 60.2Z" fill="url(#hero-radar-wedge)"/>
+                        <path d="M170.0 60.2A300 300 0 0 1 470.0 60.2" fill="none" stroke="#D4D8DE" stroke-width="3"/>
+                    </g>
+                    <circle cx="320" cy="320" r="300" fill="none" stroke="#FFFFFF" stroke-opacity="0.28"/>
+                    <circle cx="320" cy="320" r="240" fill="none" stroke="#FFFFFF" stroke-opacity="0.12"/>
+                    <circle cx="320" cy="320" r="180" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-dasharray="4 6"/>
+                    <circle cx="320" cy="320" r="120" fill="none" stroke="#FFFFFF" stroke-opacity="0.16"/>
+                    <path d="M260.0 216.1L170.0 60.2M380.0 216.1L470.0 60.2M440.0 320.0L620.0 320.0M380.0 423.9L470.0 579.8M260.0 423.9L170.0 579.8M200.0 320.0L20.0 320.0" stroke="#FFFFFF" stroke-opacity="0.14"/>
+                    <path d="M620.0 320.0L608.0 320.0M619.6 335.7L614.6 335.4M618.4 351.4L613.4 350.8M616.3 366.9L611.4 366.1M613.4 382.4L608.6 381.3M609.8 397.6L604.9 396.4M605.3 412.7L600.6 411.2M600.1 427.5L595.4 425.7M594.1 442.0L589.5 440.0M587.3 456.2L582.8 453.9M579.8 470.0L569.4 464.0M571.6 483.4L567.4 480.7M562.7 496.3L558.7 493.4M553.1 508.8L549.3 505.6M542.9 520.7L539.2 517.4M532.1 532.1L528.6 528.6M520.7 542.9L517.4 539.2M508.8 553.1L505.6 549.3M496.3 562.7L493.4 558.7M483.4 571.6L480.7 567.4M470.0 579.8L464.0 569.4M456.2 587.3L453.9 582.8M442.0 594.1L440.0 589.5M427.5 600.1L425.7 595.4M412.7 605.3L411.2 600.6M397.6 609.8L396.4 604.9M382.4 613.4L381.3 608.6M366.9 616.3L366.1 611.4M351.4 618.4L350.8 613.4M335.7 619.6L335.4 614.6M320.0 620.0L320.0 608.0M304.3 619.6L304.6 614.6M288.6 618.4L289.2 613.4M273.1 616.3L273.9 611.4M257.6 613.4L258.7 608.6M242.4 609.8L243.6 604.9M227.3 605.3L228.8 600.6M212.5 600.1L214.3 595.4M198.0 594.1L200.0 589.5M183.8 587.3L186.1 582.8M170.0 579.8L176.0 569.4M156.6 571.6L159.3 567.4M143.7 562.7L146.6 558.7M131.2 553.1L134.4 549.3M119.3 542.9L122.6 539.2M107.9 532.1L111.4 528.6M97.1 520.7L100.8 517.4M86.9 508.8L90.7 505.6M77.3 496.3L81.3 493.4M68.4 483.4L72.6 480.7M60.2 470.0L70.6 464.0M52.7 456.2L57.2 453.9M45.9 442.0L50.5 440.0M39.9 427.5L44.6 425.7M34.7 412.7L39.4 411.2M30.2 397.6L35.1 396.4M26.6 382.4L31.4 381.3M23.7 366.9L28.6 366.1M21.6 351.4L26.6 350.8M20.4 335.7L25.4 335.4M20.0 320.0L32.0 320.0M20.4 304.3L25.4 304.6M21.6 288.6L26.6 289.2M23.7 273.1L28.6 273.9M26.6 257.6L31.4 258.7M30.2 242.4L35.1 243.6M34.7 227.3L39.4 228.8M39.9 212.5L44.6 214.3M45.9 198.0L50.5 200.0M52.7 183.8L57.2 186.1M60.2 170.0L70.6 176.0M68.4 156.6L72.6 159.3M77.3 143.7L81.3 146.6M86.9 131.2L90.7 134.4M97.1 119.3L100.8 122.6M107.9 107.9L111.4 111.4M119.3 97.1L122.6 100.8M131.2 86.9L134.4 90.7M143.7 77.3L146.6 81.3M156.6 68.4L159.3 72.6M170.0 60.2L176.0 70.6M183.8 52.7L186.1 57.2M198.0 45.9L200.0 50.5M212.5 39.9L214.3 44.6M227.3 34.7L228.8 39.4M242.4 30.2L243.6 35.1M257.6 26.6L258.7 31.4M273.1 23.7L273.9 28.6M288.6 21.6L289.2 26.6M304.3 20.4L304.6 25.4M320.0 20.0L320.0 32.0M335.7 20.4L335.4 25.4M351.4 21.6L350.8 26.6M366.9 23.7L366.1 28.6M382.4 26.6L381.3 31.4M397.6 30.2L396.4 35.1M412.7 34.7L411.2 39.4M427.5 39.9L425.7 44.6M442.0 45.9L440.0 50.5M456.2 52.7L453.9 57.2M470.0 60.2L464.0 70.6M483.4 68.4L480.7 72.6M496.3 77.3L493.4 81.3M508.8 86.9L505.6 90.7M520.7 97.1L517.4 100.8M532.1 107.9L528.6 111.4M542.9 119.3L539.2 122.6M553.1 131.2L549.3 134.4M562.7 143.7L558.7 146.6M571.6 156.6L567.4 159.3M579.8 170.0L569.4 176.0M587.3 183.8L582.8 186.1M594.1 198.0L589.5 200.0M600.1 212.5L595.4 214.3M605.3 227.3L600.6 228.8M609.8 242.4L604.9 243.6M613.4 257.6L608.6 258.7M616.3 273.1L611.4 273.9M618.4 288.6L613.4 289.2M619.6 304.3L614.6 304.6" stroke="#FFFFFF" stroke-opacity="0.3"/>
+                    <circle class="radar-node is-active" cx="320.0" cy="80.0" r="8"/>
+                    <text class="radar-label is-active" x="320.0" y="-5.0" text-anchor="middle">HOUSING</text>
+                    <circle class="radar-node" cx="527.8" cy="200.0" r="8"/>
+                    <text class="radar-label" x="605.8" y="160.0" text-anchor="start">EVENTS</text>
+                    <circle class="radar-node" cx="527.8" cy="440.0" r="8"/>
+                    <text class="radar-label" x="605.8" y="490.0" text-anchor="start">BODYGUARD</text>
+                    <circle class="radar-node" cx="320.0" cy="560.0" r="8"/>
+                    <text class="radar-label" x="320.0" y="655.0" text-anchor="middle">BUSINESS</text>
+                    <circle class="radar-node" cx="112.2" cy="440.0" r="8"/>
+                    <text class="radar-label" x="34.2" y="490.0" text-anchor="end">VALUABLES</text>
+                    <circle class="radar-node" cx="112.2" cy="200.0" r="8"/>
+                    <text class="radar-label" x="34.2" y="160.0" text-anchor="end">TRAVEL</text>
+                    <circle cx="320" cy="320" r="104" fill="#0A0A0A" stroke="#FFFFFF" stroke-opacity="0.35"/>
+                    <path d="M320 262 358 276v30c0 28-17 45-38 55-21-10-38-27-38-55v-30z" fill="none" stroke="#E6E8EB" stroke-width="2.5" stroke-linejoin="round"/>
+                    <path d="M304 309l11 11 22-24" fill="none" stroke="#D4D8DE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    <text class="radar-count" x="320" y="390" text-anchor="middle">01 / 06</text>
+                </svg>
             </div>
 
         </div>
@@ -395,6 +484,6 @@
         <i class="fab fa-whatsapp"></i>
     </a>
 
-    <script src="/global.js?v=20260506c"></script>
+    <script src="/global.js?v=20261118b"></script>
 </body>
 </html>

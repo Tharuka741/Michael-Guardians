@@ -206,10 +206,104 @@ function initClientSlider() {
     startAutoSlide();
 }
 
+function initServiceRadar() {
+    const radar = document.querySelector('[data-service-radar]');
+    const buttons = Array.from(document.querySelectorAll('.hero-service'));
+
+    if (!radar || !buttons.length) {
+        return;
+    }
+
+    const wedge = radar.querySelector('.radar-wedge');
+    const nodes = radar.querySelectorAll('.radar-node');
+    const labels = radar.querySelectorAll('.radar-label');
+    const counter = radar.querySelector('.radar-count');
+    const list = buttons[0].parentElement;
+    const total = buttons.length;
+    const step = 360 / total;
+    const pad = value => String(value).padStart(2, '0');
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const phoneViewport = window.matchMedia('(max-width: 600px)');
+    const svg = radar.querySelector('svg');
+
+    // On phones the dial is cropped tight (labels are hidden in CSS) so it reads larger.
+    const syncViewBox = () => {
+        if (svg) {
+            svg.setAttribute('viewBox', phoneViewport.matches ? '10 10 620 620' : '-80 -40 800 720');
+        }
+    };
+
+    syncViewBox();
+    if (typeof phoneViewport.addEventListener === 'function') {
+        phoneViewport.addEventListener('change', syncViewBox);
+    } else if (typeof phoneViewport.addListener === 'function') {
+        phoneViewport.addListener(syncViewBox);
+    }
+
+    let current = 0;
+    let turn = 0;
+    let isPaused = false;
+    let autoplay = null;
+
+    const select = index => {
+        // Rotate the shortest way round so the sweep never spins backwards a full turn.
+        let delta = (index - current) % total;
+        if (delta > total / 2) delta -= total;
+        if (delta < -total / 2) delta += total;
+
+        turn += delta * step;
+        current = index;
+
+        if (wedge) {
+            wedge.style.transform = `rotate(${turn}deg)`;
+        }
+
+        buttons.forEach((button, i) => {
+            const isActive = i === index;
+            button.classList.toggle('is-active', isActive);
+            button.setAttribute('aria-pressed', String(isActive));
+        });
+        nodes.forEach((node, i) => node.classList.toggle('is-active', i === index));
+        labels.forEach((label, i) => label.classList.toggle('is-active', i === index));
+
+        if (counter) {
+            counter.textContent = `${pad(index + 1)} / ${pad(total)}`;
+        }
+    };
+
+    const stopAutoplay = () => {
+        if (autoplay) {
+            clearInterval(autoplay);
+            autoplay = null;
+        }
+    };
+
+    buttons.forEach((button, index) => {
+        button.addEventListener('click', () => {
+            stopAutoplay();
+            select(index);
+        });
+    });
+
+    list.addEventListener('mouseenter', () => { isPaused = true; });
+    list.addEventListener('mouseleave', () => { isPaused = false; });
+    list.addEventListener('focusin', () => { isPaused = true; });
+    list.addEventListener('focusout', () => { isPaused = false; });
+
+    if (!reduceMotion.matches) {
+        autoplay = window.setInterval(() => {
+            if (!isPaused && !document.hidden) {
+                select((current + 1) % total);
+            }
+        }, 4500);
+    }
+}
+
 function initSite() {
     initMobileMenu();
     initRevealAnimations();
     initClientSlider();
+    initServiceRadar();
 }
 
 if (document.readyState === 'loading') {

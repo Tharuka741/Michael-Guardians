@@ -12,13 +12,13 @@
     <meta name="apple-mobile-web-app-title" content="Michael Guardians">
     <link rel="manifest" href="/Resources/favicons/site.webmanifest">
     <link rel="stylesheet" href="style.css?v=20260508d">
-    <link rel="stylesheet" href="global.css?v=20260508e">
+    <link rel="stylesheet" href="global.css?v=20261118c">
 
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
 
 
 </head>
@@ -59,28 +59,82 @@
     </header>
     
     <!-- Hero Section -->
-    <section class="hero" id="home">
+    <section class="hero hero--home" id="home">
+        <div class="hero-bg" aria-hidden="true">
+            <svg class="hero-bg-art" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+                <g fill="none" stroke="#FFFFFF">
+                    <circle cx="1040" cy="480" r="360" stroke-opacity="0.06"/>
+                    <circle cx="1040" cy="480" r="470" stroke-opacity="0.05"/>
+                    <circle cx="1040" cy="480" r="600" stroke-opacity="0.045"/>
+                    <circle cx="1040" cy="480" r="750" stroke-opacity="0.035"/>
+                    <circle cx="1040" cy="480" r="920" stroke-opacity="0.03"/>
+                    <circle cx="1040" cy="480" r="1110" stroke-opacity="0.025"/>
+                    <path d="M0 480H1440" stroke-opacity="0.05"/>
+                </g>
+            </svg>
+            <div class="hero-noise"></div>
+        </div>
+
         <div class="hero-inner">
 
             <!-- Left Content -->
             <div class="hero-content">
-                <div class="hero-badge">
+                <div class="hero-badge hero-rise">
                     <i class="fas fa-shield-alt"></i>
                     Premium Security Solutions
                 </div>
 
-                <h1 class="hero-title">
-                    Michael Guardians
-                </h1>
+                <h1 class="hero-title hero-rise">Protecting what matters most.</h1>
 
-                <p class="hero-subtitle">
-                    Protecting what matters most with elite personnel, advanced surveillance,
-                    and modern security technologies designed to safeguard your assets.
+                <p class="hero-subtitle hero-rise">
+                    Elite personnel, advanced surveillance and modern security technologies
+                    designed to safeguard your people and assets.
                 </p>
 
-                <div class="hero-buttons">
+                <div class="hero-buttons hero-rise">
                     <a href="/services/index.html" class="btn btn-primary">Our Services</a>
                     <a href="/contact/index.html#contact-section" class="btn btn-secondary">Get Quote</a>
+                </div>
+            </div>
+
+            <!-- Crest -->
+            <div class="hero-crest">
+                <svg class="hero-crest-halo" viewBox="-620 -620 1240 1240" aria-hidden="true">
+                    <g fill="none" stroke="#FFFFFF">
+                        <circle r="190" stroke-opacity="0.06"/>
+                        <circle r="250" stroke-opacity="0.05"/>
+                        <circle r="320" stroke-opacity="0.045"/>
+                        <circle r="400" stroke-opacity="0.035"/>
+                        <circle r="500" stroke-opacity="0.03"/>
+                        <circle r="620" stroke-opacity="0.025"/>
+                    </g>
+                </svg>
+                <svg class="hero-crest-art" viewBox="0 0 600 600" aria-hidden="true">
+                    <defs>
+                        <radialGradient id="hero-crest-glow" cx="50%" cy="50%" r="50%">
+                            <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.12"/>
+                            <stop offset="0.6" stop-color="#FFFFFF" stop-opacity="0.03"/>
+                            <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+                        </radialGradient>
+                        <path id="hero-crest-text" d="M300 300m-262 0a262 262 0 1 1 524 0a262 262 0 1 1 -524 0"/>
+                    </defs>
+                    <circle cx="300" cy="300" r="300" fill="url(#hero-crest-glow)"/>
+                    <path d="M450.0 300.0L530.0 300.0M447.7 326.0L497.0 334.7M441.0 351.3L487.9 368.4M429.9 375.0L499.2 415.0M414.9 396.4L453.2 428.6M396.4 414.9L428.6 453.2M375.0 429.9L415.0 499.2M351.3 441.0L368.4 487.9M326.0 447.7L334.7 497.0M300.0 450.0L300.0 530.0M274.0 447.7L265.3 497.0M248.7 441.0L231.6 487.9M225.0 429.9L185.0 499.2M203.6 414.9L171.4 453.2M185.1 396.4L146.8 428.6M170.1 375.0L100.8 415.0M159.0 351.3L112.1 368.4M152.3 326.0L103.0 334.7M150.0 300.0L70.0 300.0M152.3 274.0L103.0 265.3M159.0 248.7L112.1 231.6M170.1 225.0L100.8 185.0M185.1 203.6L146.8 171.4M203.6 185.1L171.4 146.8M225.0 170.1L185.0 100.8M248.7 159.0L231.6 112.1M274.0 152.3L265.3 103.0M300.0 150.0L300.0 70.0M326.0 152.3L334.7 103.0M351.3 159.0L368.4 112.1M375.0 170.1L415.0 100.8M396.4 185.1L428.6 146.8M414.9 203.6L453.2 171.4M429.9 225.0L499.2 185.0M441.0 248.7L487.9 231.6M447.7 274.0L497.0 265.3" stroke="#FFFFFF" stroke-opacity="0.07"/>
+                    <g class="hero-spin-rev"><path d="M596.0 300.0L586.0 300.0M595.8 310.3L591.8 310.2M595.3 320.6L591.3 320.4M594.4 330.9L590.4 330.5M593.1 341.2L589.2 340.6M591.5 351.4L587.6 350.7M589.5 361.5L585.6 360.7M587.2 371.6L583.3 370.6M584.5 381.6L580.7 380.5M581.5 391.5L577.7 390.2M578.1 401.2L574.4 399.9M574.4 410.9L570.7 409.4M570.4 420.4L566.8 418.8M566.0 429.8L562.4 428.0M561.4 439.0L557.8 437.1M556.3 448.0L547.7 443.0M551.0 456.9L547.6 454.7M545.4 465.5L542.1 463.3M539.5 474.0L536.2 471.6M533.3 482.2L530.1 479.8M526.7 490.3L523.7 487.7M520.0 498.1L517.0 495.4M512.9 505.6L510.0 502.8M505.6 512.9L502.8 510.0M498.1 520.0L495.4 517.0M490.3 526.7L487.7 523.7M482.2 533.3L479.8 530.1M474.0 539.5L471.6 536.2M465.5 545.4L463.3 542.1M456.9 551.0L454.7 547.6M448.0 556.3L443.0 547.7M439.0 561.4L437.1 557.8M429.8 566.0L428.0 562.4M420.4 570.4L418.8 566.8M410.9 574.4L409.4 570.7M401.2 578.1L399.9 574.4M391.5 581.5L390.2 577.7M381.6 584.5L380.5 580.7M371.6 587.2L370.6 583.3M361.5 589.5L360.7 585.6M351.4 591.5L350.7 587.6M341.2 593.1L340.6 589.2M330.9 594.4L330.5 590.4M320.6 595.3L320.4 591.3M310.3 595.8L310.2 591.8M300.0 596.0L300.0 586.0M289.7 595.8L289.8 591.8M279.4 595.3L279.6 591.3M269.1 594.4L269.5 590.4M258.8 593.1L259.4 589.2M248.6 591.5L249.3 587.6M238.5 589.5L239.3 585.6M228.4 587.2L229.4 583.3M218.4 584.5L219.5 580.7M208.5 581.5L209.8 577.7M198.8 578.1L200.1 574.4M189.1 574.4L190.6 570.7M179.6 570.4L181.2 566.8M170.2 566.0L172.0 562.4M161.0 561.4L162.9 557.8M152.0 556.3L157.0 547.7M143.1 551.0L145.3 547.6M134.5 545.4L136.7 542.1M126.0 539.5L128.4 536.2M117.8 533.3L120.2 530.1M109.7 526.7L112.3 523.7M101.9 520.0L104.6 517.0M94.4 512.9L97.2 510.0M87.1 505.6L90.0 502.8M80.0 498.1L83.0 495.4M73.3 490.3L76.3 487.7M66.7 482.2L69.9 479.8M60.5 474.0L63.8 471.6M54.6 465.5L57.9 463.3M49.0 456.9L52.4 454.7M43.7 448.0L52.3 443.0M38.6 439.0L42.2 437.1M34.0 429.8L37.6 428.0M29.6 420.4L33.2 418.8M25.6 410.9L29.3 409.4M21.9 401.2L25.6 399.9M18.5 391.5L22.3 390.2M15.5 381.6L19.3 380.5M12.8 371.6L16.7 370.6M10.5 361.5L14.4 360.7M8.5 351.4L12.4 350.7M6.9 341.2L10.8 340.6M5.6 330.9L9.6 330.5M4.7 320.6L8.7 320.4M4.2 310.3L8.2 310.2M4.0 300.0L14.0 300.0M4.2 289.7L8.2 289.8M4.7 279.4L8.7 279.6M5.6 269.1L9.6 269.5M6.9 258.8L10.8 259.4M8.5 248.6L12.4 249.3M10.5 238.5L14.4 239.3M12.8 228.4L16.7 229.4M15.5 218.4L19.3 219.5M18.5 208.5L22.3 209.8M21.9 198.8L25.6 200.1M25.6 189.1L29.3 190.6M29.6 179.6L33.2 181.2M34.0 170.2L37.6 172.0M38.6 161.0L42.2 162.9M43.7 152.0L52.3 157.0M49.0 143.1L52.4 145.3M54.6 134.5L57.9 136.7M60.5 126.0L63.8 128.4M66.7 117.8L69.9 120.2M73.3 109.7L76.3 112.3M80.0 101.9L83.0 104.6M87.1 94.4L90.0 97.2M94.4 87.1L97.2 90.0M101.9 80.0L104.6 83.0M109.7 73.3L112.3 76.3M117.8 66.7L120.2 69.9M126.0 60.5L128.4 63.8M134.5 54.6L136.7 57.9M143.1 49.0L145.3 52.4M152.0 43.7L157.0 52.3M161.0 38.6L162.9 42.2M170.2 34.0L172.0 37.6M179.6 29.6L181.2 33.2M189.1 25.6L190.6 29.3M198.8 21.9L200.1 25.6M208.5 18.5L209.8 22.3M218.4 15.5L219.5 19.3M228.4 12.8L229.4 16.7M238.5 10.5L239.3 14.4M248.6 8.5L249.3 12.4M258.8 6.9L259.4 10.8M269.1 5.6L269.5 9.6M279.4 4.7L279.6 8.7M289.7 4.2L289.8 8.2M300.0 4.0L300.0 14.0M310.3 4.2L310.2 8.2M320.6 4.7L320.4 8.7M330.9 5.6L330.5 9.6M341.2 6.9L340.6 10.8M351.4 8.5L350.7 12.4M361.5 10.5L360.7 14.4M371.6 12.8L370.6 16.7M381.6 15.5L380.5 19.3M391.5 18.5L390.2 22.3M401.2 21.9L399.9 25.6M410.9 25.6L409.4 29.3M420.4 29.6L418.8 33.2M429.8 34.0L428.0 37.6M439.0 38.6L437.1 42.2M448.0 43.7L443.0 52.3M456.9 49.0L454.7 52.4M465.5 54.6L463.3 57.9M474.0 60.5L471.6 63.8M482.2 66.7L479.8 69.9M490.3 73.3L487.7 76.3M498.1 80.0L495.4 83.0M505.6 87.1L502.8 90.0M512.9 94.4L510.0 97.2M520.0 101.9L517.0 104.6M526.7 109.7L523.7 112.3M533.3 117.8L530.1 120.2M539.5 126.0L536.2 128.4M545.4 134.5L542.1 136.7M551.0 143.1L547.6 145.3M556.3 152.0L547.7 157.0M561.4 161.0L557.8 162.9M566.0 170.2L562.4 172.0M570.4 179.6L566.8 181.2M574.4 189.1L570.7 190.6M578.1 198.8L574.4 200.1M581.5 208.5L577.7 209.8M584.5 218.4L580.7 219.5M587.2 228.4L583.3 229.4M589.5 238.5L585.6 239.3M591.5 248.6L587.6 249.3M593.1 258.8L589.2 259.4M594.4 269.1L590.4 269.5M595.3 279.4L591.3 279.6M595.8 289.7L591.8 289.8" stroke="#FFFFFF" stroke-opacity="0.3"/></g>
+                    <circle cx="300" cy="300" r="280" fill="none" stroke="#FFFFFF" stroke-opacity="0.12"/>
+                    <circle cx="300" cy="300" r="244" fill="none" stroke="#FFFFFF" stroke-opacity="0.12"/>
+                    <g class="hero-spin-slow">
+                        <text class="hero-crest-motto"><textPath href="#hero-crest-text" textLength="1638.2" lengthAdjust="spacing">DISCIPLINED · DEDICATED · DIFFERENT · DISCIPLINED · DEDICATED · DIFFERENT ·</textPath></text>
+                    </g>
+                    <circle class="hero-spin-rev" cx="300" cy="300" r="214" fill="none" stroke="#FFFFFF" stroke-opacity="0.2" stroke-dasharray="2 8"/>
+                    <g class="hero-orbit">
+                        <circle cx="300" cy="86" r="5" class="hero-accent-fill"/>
+                        <circle cx="300" cy="86" r="12" class="hero-accent-fill" fill-opacity="0.18"/>
+                    </g>
+                </svg>
+                <div class="hero-crest-emblem">
+                    <img src="/Resources/logo/logo.png" alt="Michael Guardians crest: a shield with wings and a sword, inscribed Disciplined, Dedicated, Different">
+                    <div class="hero-crest-shine" aria-hidden="true"></div>
                 </div>
             </div>
 
@@ -93,7 +147,7 @@
 
             <!-- Left Column: Image -->
             <div class="about-image-box reveal-left">
-                <img src="/Resources/images/1.webp" alt="Security Technician" loading="lazy" decoding="async">
+                <img src="/Resources/images/security guard.png" alt="Security Technician" loading="lazy" decoding="async">
             </div>
 
             <!-- Right Column: Text -->
@@ -275,7 +329,7 @@
                     </div>
 
                     <div class="client-right-image">
-                        <img src="/Resources/images/client-1.webp" alt="Michael Guardians team with Lalan Eco-Latex" loading="lazy" decoding="async">
+                        <img src="/Resources/images/client-1.png" alt="Michael Guardians team with Lalan Eco-Latex" loading="lazy" decoding="async">
                     </div>
                 </div>
 
@@ -410,6 +464,6 @@
         <i class="fab fa-whatsapp"></i>
     </a>
     
-    <script src="/global.js?v=20260506c"></script>
+    <script src="/global.js?v=20261118b"></script>
 </body>
 </html>
