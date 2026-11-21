@@ -309,6 +309,34 @@
     margin: 0 auto;
 }
 
+/* Desktop: 3 cards on row 1, remaining 2 centered on row 2 */
+@media (min-width: 1201px) {
+    .team-grid {
+        grid-template-columns: repeat(6, 1fr);
+    }
+
+    .team-grid > .team-card {
+        grid-column: span 2;
+    }
+
+    .team-grid > .team-card:nth-child(4):nth-last-child(2) {
+        grid-column: 2 / span 2;
+    }
+
+    .team-grid > .team-card:nth-child(5):last-child {
+        grid-column: 4 / span 2;
+    }
+}
+
+/* Tablet (2 columns): center the odd last card */
+@media (min-width: 1025px) and (max-width: 1200px) {
+    .team-grid > .team-card:last-child:nth-child(odd) {
+        grid-column: 1 / -1;
+        justify-self: center;
+        width: calc((100% - clamp(20px, 3vw, 35px)) / 2);
+    }
+}
+
 
 .team-card {
     position: relative;
